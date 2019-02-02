@@ -1,4 +1,3 @@
-Welcome to the Camcode wiki!
 **Day 1:**
 Tried first code on tesseract
 Added test images
