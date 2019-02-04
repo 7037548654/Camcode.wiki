@@ -1,10 +1,10 @@
 ## Day 1:
-* Tried first code on tesseract
+* Tried first code on the tesseract
 * Added test images
 * Added demo Code
 ### Next Step:
 * Add GUI
-* Pre - processing of the Image
+* Preprocessing of the Image
 ## Day 2:
 * Added GUI
 ### Next Step:
@@ -14,7 +14,7 @@
 ## Day 4:
 * Added OCR Demo 2
 # Major Changes
-### Changed base API from Tesseract API to CloudMersive Api
+### Changed base API from Tesseract API to CloudMersive API
 ### Changed local platform to Online platform
 ### Changed GUI module from TKinter to Electron.js
 * 
@@ -23,5 +23,5 @@
 * Enhancing the output
 * Testing with various images
 * Development of GUI
-* Search for Web based Compiler API
+* Search for Web-based Compiler API
 * Combining All modules
