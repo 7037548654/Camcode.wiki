@@ -13,7 +13,15 @@
 * Added Pre- Processing Images
 ## Day 4:
 * Added OCR Demo 2
-### Major Change
-# Changed base API from Tesseract API to CloudMersive Api
-# Changed local platform to Online platform
-# Changed GUI module from TKinter to Electron.js
+# Major Changes
+### Changed base API from Tesseract API to CloudMersive Api
+### Changed local platform to Online platform
+### Changed GUI module from TKinter to Electron.js
+* 
+## Next Step
+* Development of Main Program
+* Enhancing the output
+* Testing with various images
+* Development of GUI
+* Search for Web based Compiler API
+* Combining All modules
