@@ -25,3 +25,18 @@
 * Development of GUI
 * Search for Web-based Compiler API
 * Combining All modules
+## Day 5:
+* Added Electron.js and Template from Bootstrap
+* Fixed Minor Typo's
+### Next Step
+* Develop GUI
+* Add Base File
+## Day 6:
+* Minor Changes
+## Day 7:
+* Addded Base Engine
+* Added pages
+### Next step
+* Search for Compiler
+* Add Test Data Images
+* Add Cloudmersive link
